@@ -1,3 +1,5 @@
+﻿> This bot now lives in the main app: [Adityaa-patel/spotify-stats/bot](https://github.com/Adityaa-patel/spotify-stats/tree/main/bot).
+> This repository is archived. Use the monorepo for setup and issues.
 # spotify-stats-bot
 
 A Discord bot for the same listening stats as the web app: top tracks, top
@@ -29,7 +31,7 @@ privileged intents.
 | `/following` / `/followers` | Social graph lists |
 | `/leaderboard [metric]` | Top listeners across the bot |
 | `/neighbours` | People you follow with the closest taste |
-| `/shout user message:…` | Public note on someone's profile |
+| `/shout user message:â€¦` | Public note on someone's profile |
 | `/clearshouts confirm:true` | Delete shouts left on your profile |
 | `/recommend` | New artists from your top genre |
 | `/demo [range]` | Preview everything with generated sample data |
@@ -50,7 +52,7 @@ There is a small Last.fm-ish layer on top of the stats:
 - **Follows** are one-way. `/follow`, `/unfollow`, `/following`, `/followers`.
 - **Profiles** show top artist and track, scrobbles, listening time, streak,
   follower counts, loved count and the latest shouts.
-- **Compatibility** compares two users’ top artists, tracks and genres. 100%
+- **Compatibility** compares two usersâ€™ top artists, tracks and genres. 100%
   means the same rotation.
 - **Neighbours** ranks the people in your follow graph by that compatibility
   score. If you follow nobody, it falls back to six other linked users.
@@ -194,3 +196,4 @@ src/
 ## License
 
 MIT.
+
